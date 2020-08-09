@@ -1,0 +1,2 @@
+# Introduction
+Discord for Organizations is a project for the Discord for Organizations Discord bot, you can add it here: <https://discord.com/oauth2/authorize?client_id=741811150110457907&scope=bot&permissions=2146958847>.
